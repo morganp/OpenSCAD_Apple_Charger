@@ -1,18 +1,21 @@
 # Apple charger case with cable clips
 
 A case that wraps an Apple charger and carries three cable clips. The fit is
-good, but the shiny charger plastic is slippery. This folder holds the original
-design plus a revised design in two print variants.
+good, but the shiny charger plastic is slippery, so the case has inner grip
+bumps. It comes in two print variants: all PLA, or PLA with TPU corners.
 
 | Variant | Files | Materials | Status |
 |---|---|---|---|
 | **1 material** | `AppleChargerCable_1mat.3mf` | PLA only | Recommended. Works well in testing. |
 | **2 material** | `AppleChargerCable_2mat.3mf` | PLA frame, TPU corners | Works, but wasteful (see below). |
-| Original | `AppleChargerCable.scad`, `.3mf` | PLA only | First design, no bumps or chamfers. |
 
-## What changed from the original
+| 1 material | 2 material (TPU in red) |
+|---|---|
+| ![1 material variant](preview_1mat.png) | ![2 material variant](preview_2mat.png) |
 
-Both new variants share the same geometry, generated from
+## Features (both variants)
+
+Both variants share the same geometry, generated from
 `AppleChargerCable_TPU.scad`:
 
 - **Grip bumps.** Each side wall has a stadium-shaped recess on the outside
@@ -60,13 +63,11 @@ before printing.
 | File | Purpose |
 |---|---|
 | `AppleChargerCable_TPU.scad` | Source for both new variants. Set `part` to `single`, `pla`, `tpu` or `assembly`. |
-| `AppleChargerCable.scad` | Original single material design. Unchanged. |
-| `obj_1_Body1.stl` | Case body imported by both SCAD files. |
+| `obj_1_Body1.stl` | Case body imported by the SCAD file. |
 | `AppleChargerCable_single.stl` | 1 material export. |
 | `AppleChargerCable_pla.stl`, `AppleChargerCable_tpu.stl` | 2 material exports. Same origin, load together. |
 | `AppleChargerCable_1mat.3mf`, `AppleChargerCable_2mat.3mf` | Bambu Studio projects with filament assignment. |
-| `AppleChargerCable.3mf`, `AppleChargerCable-v2.3mf` | Older 3MF files from the original design. |
-| `preview_single.png`, `preview_assembly.png` | Renders of each variant (TPU in red). |
+| `preview_1mat.png`, `preview_2mat.png` | Renders of each variant (TPU in red). |
 
 ## Regenerating
 
